@@ -1,0 +1,7 @@
+flask
+pandas
+mongoengine
+xgboost
+joblib
+scikit-learn
+
